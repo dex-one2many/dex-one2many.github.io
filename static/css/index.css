@@ -418,6 +418,7 @@ p.section__lead {
   font-weight: 500;
   color: var(--text);
 }
+.venue--sub { margin-top: 2px; font-size: 0.95em; }
 .venue strong { font-weight: 700; }
 .venue__emoji { margin-right: 2px; }
 
